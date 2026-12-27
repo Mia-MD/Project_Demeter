@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bswl5ihtto06a"]
+
+[ext_resource type="PackedScene" uid="uid://b5xgpl84mr7uo" path="res://Map.tscn" id="1_qpjuv"]
+[ext_resource type="PackedScene" uid="uid://ds4q1vsycbism" path="res://player.tscn" id="2_fy505"]
+
+[node name="Area" type="Node2D" unique_id=2079062878]
+
+[node name="Map" parent="." unique_id=497386950 instance=ExtResource("1_qpjuv")]
+
+[node name="Player" parent="." unique_id=329933775 instance=ExtResource("2_fy505")]
+position = Vector2(142, 72)
