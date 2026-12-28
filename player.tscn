@@ -27,3 +27,9 @@ sprite_frames = SubResource("SpriteFrames_u42ht")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=638891353]
 position = Vector2(0.5, 2)
 shape = SubResource("RectangleShape2D_ojce3")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=943965123]
+limit_left = 0
+limit_top = 0
+limit_right = 1280
+limit_bottom = 960
