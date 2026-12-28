@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://ds4q1vsycbism"]
 
 [ext_resource type="Script" uid="uid://dm6xlu0og428h" path="res://character_body_2d.gd" id="1_onrkg"]
-[ext_resource type="Texture2D" uid="uid://b0wtdr4oc1kb5" path="res://testchara.png" id="2_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://cq77k63vv48bv" path="res://balortest.png" id="2_onrkg"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_u42ht"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_i3pqv")
+"texture": ExtResource("2_onrkg")
 }],
 "loop": 1,
 "name": &"default",
@@ -15,7 +15,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ojce3"]
-size = Vector2(16, 29)
+size = Vector2(23, 30)
 
 [node name="Player" type="CharacterBody2D" unique_id=329933775]
 physics_interpolation_mode = 1
@@ -25,5 +25,5 @@ script = ExtResource("1_onrkg")
 sprite_frames = SubResource("SpriteFrames_u42ht")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=638891353]
-position = Vector2(0, 1.5)
+position = Vector2(0.5, 2)
 shape = SubResource("RectangleShape2D_ojce3")
