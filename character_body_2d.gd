@@ -9,4 +9,4 @@ func get_input():
 # Idk why it seems like the character becomes blurry when it moves...
 func _physics_process(delta: float) -> void:
 	get_input()
-	move_and_slide()
+	move_and_slide() 

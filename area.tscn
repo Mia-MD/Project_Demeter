@@ -2,10 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://b5xgpl84mr7uo" path="res://Map.tscn" id="1_qpjuv"]
 [ext_resource type="PackedScene" uid="uid://ds4q1vsycbism" path="res://player.tscn" id="2_fy505"]
+[ext_resource type="PackedScene" uid="uid://d147t0wfc4kkh" path="res://resource.tscn" id="2_o6stw"]
 
 [node name="Area" type="Node2D" unique_id=2079062878]
 
 [node name="Map" parent="." unique_id=497386950 instance=ExtResource("1_qpjuv")]
+
+[node name="Resource" parent="Map" unique_id=587049964 instance=ExtResource("2_o6stw")]
+position = Vector2(196, 72)
 
 [node name="Player" parent="." unique_id=329933775 instance=ExtResource("2_fy505")]
 position = Vector2(142, 72)
