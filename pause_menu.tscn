@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bi37k7573nl6y"]
+
+[ext_resource type="Script" uid="uid://442mlbjix4sl" path="res://pause_menu.gd" id="1_hdmo1"]
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=1408607847]
+process_mode = 3
+script = ExtResource("1_hdmo1")
+
+[node name="Panel" type="Panel" parent="." unique_id=539215523]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1102457804]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.0
+offset_top = -46.5
+offset_right = 48.0
+offset_bottom = 46.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=271261594]
+layout_mode = 2
+text = "Pause"
+horizontal_alignment = 1
+
+[node name="Continue" type="Button" parent="VBoxContainer" unique_id=2053390568]
+layout_mode = 2
+text = "Continue"
+
+[node name="MainMenu" type="Button" parent="VBoxContainer" unique_id=1791333788]
+layout_mode = 2
+text = "Main Menu"
+
+[connection signal="pressed" from="VBoxContainer/Continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="VBoxContainer/MainMenu" to="." method="_on_main_menu_pressed"]
