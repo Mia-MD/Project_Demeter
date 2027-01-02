@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://derlnvgnbfa28"]
+
+[ext_resource type="Texture2D" uid="uid://bbn6llc3yd4rp" path="res://bg2.jpg" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://ch83bhwrenldb" path="res://main_menu.gd" id="1_7vrkn"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5b2tc"]
+texture = ExtResource("1_06t4h")
+modulate_color = Color(0.89492244, 0.89492244, 0.8949224, 1)
+
+[node name="MainMenu" type="Control" unique_id=524971153]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7vrkn")
+
+[node name="Panel" type="Panel" parent="." unique_id=854044953]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_5b2tc")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1122824706]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -43.0
+offset_top = -29.0
+offset_right = 53.0
+offset_bottom = 86.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 11
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=784346181]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Start Game"
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=658172302]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Settings"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1157953601]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Quit"
+
+[node name="Label" type="Label" parent="." unique_id=1420506568]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -124.0
+offset_top = 40.0
+offset_right = 129.0
+offset_bottom = 85.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+text = "Project Demeter"
+
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]
